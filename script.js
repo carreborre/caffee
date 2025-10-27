@@ -164,7 +164,7 @@ document.addEventListener('DOMContentLoaded', function() {
             'footer.contact_title': 'تواصل معنا',
             'footer.address': 'بني مسوس، الجزائر العاصمة، الجزائر',
             'footer.phone': '+213 541 23 45 67',
-            'footer.email': 'info@carreborre.com',
+            'footer.email': 'Carreborre@gmail.com',
 
             'menu.header.title': 'قائمتنا',
             'menu.header.subtitle': 'اكتشف عروضنا الشهية',
@@ -274,7 +274,7 @@ document.addEventListener('DOMContentLoaded', function() {
             'footer.contact_title': 'Nous contacter',
             'footer.address': 'Béni Messous, Alger, Algérie',
             'footer.phone': '+213 541 23 45 67',
-            'footer.email': 'info@carreborre.com',
+            'footer.email': 'Carreborre@gmail.com',
             'footer.copy': '© 2025 Carreborre. Tous droits réservés.',
 
             'menu.header.title': 'Notre Menu',

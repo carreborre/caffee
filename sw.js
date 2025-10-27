@@ -1,4 +1,4 @@
-const CACHE_NAME = 'caribori-v3';
+const CACHE_NAME = 'caribori-v4';
 const ASSETS = [
   'index.html',
   'hours.html',
@@ -33,9 +33,25 @@ self.addEventListener('fetch', (event) => {
   const req = event.request;
   const acceptHeader = req.headers.get('accept') || '';
   const isHTML = req.mode === 'navigate' || acceptHeader.includes('text/html');
+  const isCSS = acceptHeader.includes('text/css') || req.destination === 'style';
+  const isJS = acceptHeader.includes('application/javascript') || req.destination === 'script';
 
   if (isHTML) {
     // Network-first for pages to prevent stale HTML
+    event.respondWith(
+      fetch(req)
+        .then((networkResponse) => {
+          const clone = networkResponse.clone();
+          caches.open(CACHE_NAME).then((cache) => cache.put(req, clone));
+          return networkResponse;
+        })
+        .catch(() => caches.match(req))
+    );
+    return;
+  }
+
+  // Network-first for CSS and JS to avoid stale styles/scripts
+  if (isCSS || isJS) {
     event.respondWith(
       fetch(req)
         .then((networkResponse) => {
