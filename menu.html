@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>كاريبوري - القائمة</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="icon" type="image/svg+xml" href="assets/espresso.svg">
+    <link rel="manifest" href="manifest.json">
+    <meta name="description" content="كاريبوري — قهوة فاخرة ومخبوزات طازجة وأجواء دافئة.">
+    <meta property="og:title" content="كاريبوري - القائمة">
+    <meta property="og:description" content="قهوة فاخرة ومخبوزات طازجة وأجواء دافئة في قلب الجزائر.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="/img/espresso-menu.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <a href="index.html">
+                    <i class="fas fa-mug-hot"></i>
+                    <span data-i18n="brand.name">كاريبوري</span>
+                </a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" data-i18n="nav.home">الرئيسية</a></li>
+                <li><a href="menu.html" class="active" data-i18n="nav.menu">القائمة</a></li>
+                <li><a href="order.html" data-i18n="nav.order">اطلب الآن</a></li>
+                <li><a href="hours.html" data-i18n="nav.hours">ساعات العمل</a></li>
+                <li><a href="contact.html" data-i18n="nav.contact">اتصل بنا</a></li>
+            </ul>
+            <div class="lang-switcher">
+                <button class="lang-btn" id="lang-ar">🇩🇿 العربية</button>
+            </div>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+    <!-- Special Offer Banner (same as home) -->
+    <div class="special-banner">
+        <div class="container">
+            <span class="special-text">🔥 عرض اليوم: قهوة + كرواسون بـ 450 دج فقط!</span>
+            <a href="https://wa.me/213664029193?text=أريد%20عرض%20اليوم%20-%20قهوة%20وكرواسون" class="special-btn">اطلب الآن</a>
+        </div>
+    </div>
+
+    <header class="page-header">
+        <div class="container">
+            <h1 data-i18n="menu.header.title">قائمتنا</h1>
+            <p data-i18n="menu.header.subtitle">اكتشف عروضنا الشهية</p>
+        </div>
+    </header>
+
+    <main>
+        <section class="menu-section">
+            <div class="container">
+                <div class="menu-tabs">
+                    <button class="tab-btn active" data-category="hot-coffee">
+                        <i class="fas fa-mug-hot"></i>
+                        <span data-i18n="menu.tabs.hot">قهوة ساخنة</span>
+                    </button>
+                    <button class="tab-btn" data-category="cold-coffee">
+                        <i class="fas fa-glass-whiskey"></i>
+                        <span data-i18n="menu.tabs.cold">قهوة باردة</span>
+                    </button>
+                    <button class="tab-btn" data-category="desserts">
+                        <i class="fas fa-cookie"></i>
+                        <span data-i18n="menu.tabs.desserts">حلويات</span>
+                    </button>
+                    <button class="tab-btn" data-category="hot-meals">
+                        <i class="fas fa-utensils"></i>
+                        <span data-i18n="menu.tabs.meals">وجبات ساخنة</span>
+                    </button>
+                </div>
+
+                <div class="menu-category active" id="hot-coffee">
+                    <h2 data-i18n="menu.hot.title">قهوة ساخنة</h2>
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <div class="menu-item-badge" data-i18n="menu.badge.popular">الأكثر طلبًا</div>
+                            <div class="menu-item-image">
+                                <img src="img/espresso-menu.jpg" alt="Espresso">
+                            </div>
+                            <div class="menu-item-info">
+                                <h3 data-i18n="menu.hot.espresso.name">إسبريسو</h3>
+                                <p class="description" data-i18n="menu.hot.espresso.desc">جرعة مركزة من القهوة بطبقة كريما غنية.</p>
+                                <span class="price" data-i18n="menu.hot.espresso.price">200 دج</span>
+                            </div>
+                        </div>
+
+                        <div class="menu-item">
+                            <div class="menu-item-image">
+                                <img src="img/cappuccino.jpg" alt="Cappuccino">
+                            </div>
+                            <div class="menu-item-info">
+                                <h3 data-i18n="menu.hot.cappuccino.name">كابوتشينو</h3>
+                                <p class="description" data-i18n="menu.hot.cappuccino.desc">إسبريسو مع حليب مبخر ورغوة ناعمة بتوازن مثالي.</p>
+                                <span class="price" data-i18n="menu.hot.cappuccino.price">350 دج</span>
+                            </div>
+                        </div>
+
+                        <div class="menu-item">
+                            <div class="menu-item-image">
+                                <img src="img/latte.jpg" alt="Latte">
+                            </div>
+                            <div class="menu-item-info">
+                                <h3 data-i18n="menu.hot.latte.name">لاتيه</h3>
+                                <p class="description" data-i18n="menu.hot.latte.desc">إسبريسو ناعم مع حليب مبخر وطبقة رغوة خفيفة.</p>
+                                <span class="price" data-i18n="menu.hot.latte.price">350 دج</span>
+                            </div>
+                        </div>
+
+                        <div class="menu-item">
+                            <div class="menu-item-image">
+                                <img src="img/americano.jpg" alt="Americano">
+                            </div>
+                            <div class="menu-item-info">
+                                <h3 data-i18n="menu.hot.americano.name">أمريكانو</h3>
+                                <p class="description" data-i18n="menu.hot.americano.desc">إسبريسو مخفف بماء ساخن لنكهة سلسة وغنية.</p>
+                                <span class="price" data-i18n="menu.hot.americano.price">250 دج</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-category" id="cold-coffee">
+                    <h2 data-i18n="menu.cold.title">قهوة باردة</h2>
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <div class="menu-item-badge" data-i18n="menu.badge.refreshing">منعش</div>
+                            <div class="menu-item-image">
+                                <img src="img/iced-coffee.jpg" alt="Iced Coffee">
+                            </div>
+                            <div class="menu-item-info">
+                                <h3 data-i18n="menu.cold.iced.name">قهوة مثلجة</h3>
+                                <p class="description" data-i18n="menu.cold.iced.desc">قهوة مبردة مع مكعبات الثلج لتجربة منعشة.</p>
+                                <span class="price" data-i18n="menu.cold.iced.price">300 دج</span>
+                            </div>
+                        </div>
+
+                        <div class="menu-item">
+                            <div class="menu-item-badge" data-i18n="menu.badge.signature">مميزة</div>
+                            <div class="menu-item-image">
+                                <img src="img/cold-brew.jpg" alt="Cold Brew">
+                            </div>
+                            <div class="menu-item-info">
+                                <h3 data-i18n="menu.cold.brew.name">كولد برو</h3>
+                                <p class="description" data-i18n="menu.cold.brew.desc">منقوع ببطء لمدة 12 ساعة بطعم ناعم وحموضة أقل.</p>
+                                <span class="price" data-i18n="menu.cold.brew.price">350 دج</span>
+                            </div>
+                        </div>
+
+                        <div class="menu-item">
+                            <div class="menu-item-badge" data-i18n="menu.badge.premium">فاخر</div>
+                            <div class="menu-item-image">
+                                <img src="img/frappuccino.jpg" alt="Frappuccino">
+                            </div>
+                            <div class="menu-item-info">
+                                <h3 data-i18n="menu.cold.frappuccino.name">فرابوتشينو</h3>
+                                <p class="description" data-i18n="menu.cold.frappuccino.desc">مشروب قهوة مخلوط مع الثلج والحليب بنكهات متنوعة ومزيّن بكريمة.</p>
+                                <span class="price" data-i18n="menu.cold.frappuccino.price">450 دج</span>
+                            </div>
+                        </div>
+
+                        <div class="menu-item">
+                            <div class="menu-item-image">
+                                <img src="img/affogato.jpg" alt="Affogato">
+                            </div>
+                            <div class="menu-item-info">
+                                <h3 data-i18n="menu.cold.affogato.name">أفوجاتو</h3>
+                                <p class="description" data-i18n="menu.cold.affogato.desc">إسبريسو يُسكب فوق آيس كريم الفانيليا لمذاق رائع.</p>
+                                <span class="price" data-i18n="menu.cold.affogato.price">500 دج</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-category" id="desserts">
+                    <h2 data-i18n="menu.desserts.title">حلويات</h2>
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <div class="menu-item-badge" data-i18n="menu.badge.best">الأكثر مبيعًا</div>
+                            <div class="menu-item-image">
+                                <img src="img/croissant.jpg" alt="Croissant">
+                            </div>
+                            <div class="menu-item-info">
+                                <h3 data-i18n="menu.desserts.croissant.name">كرواسون</h3>
+                                <p class="description" data-i18n="menu.desserts.croissant.desc">معجنات زبدية مقرمشة.</p>
+                                <span class="price" data-i18n="menu.desserts.croissant.price">250 دج</span>
+                            </div>
+                        </div>
+
+                        <div class="menu-item">
+                            <div class="menu-item-image">
+                                <img src="img/chocolate-muffin.jpg" alt="مافن الشوكولاتة">
+                            </div>
+                            <div class="menu-item-info">
+                                <h3 data-i18n="menu.desserts.muffin.name">مافن الشوكولاتة</h3>
+                                <p class="description" data-i18n="menu.desserts.muffin.desc">مافن شوكولاتة غني مع قطع شوكولاتة.</p>
+                                <span class="price" data-i18n="menu.desserts.muffin.price">300 دج</span>
+                            </div>
+                        </div>
+
+                        <div class="menu-item">
+                            <div class="menu-item-badge" data-i18n="menu.badge.new">جديد</div>
+                            <div class="menu-item-image">
+                                <img src="img/cheesecake.jpg" alt="تشيز كيك">
+                            </div>
+                            <div class="menu-item-info">
+                                <h3 data-i18n="menu.desserts.cheesecake.name">تشيز كيك</h3>
+                                <p class="description" data-i18n="menu.desserts.cheesecake.desc">تشيز كيك نيويوركي كريمي مع صلصة التوت.</p>
+                                <span class="price" data-i18n="menu.desserts.cheesecake.price">900 دج</span>
+                            </div>
+                        </div>
+
+                        <div class="menu-item">
+                            <div class="menu-item-image">
+                                <img src="img/tiramisu.jpg" alt="تيراميسو">
+                            </div>
+                            <div class="menu-item-info">
+                                <h3 data-i18n="menu.desserts.tiramisu.name">تيراميسو</h3>
+                                <p class="description" data-i18n="menu.desserts.tiramisu.desc">تحلية إيطالية بنكهة القهوة مع ماسكاربوني كريمي.</p>
+                                <span class="price" data-i18n="menu.desserts.tiramisu.price">700 دج</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-category" id="hot-meals">
+                    <h2 data-i18n="menu.meals.title">وجبات ساخنة</h2>
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <div class="menu-item-badge" data-i18n="menu.badge.chefs">اختيار الشيف</div>
+                            <div class="menu-item-image">
+                                <img src="img/avocado-toast.jpg" alt="توست الأفوكادو">
+                            </div>
+                            <div class="menu-item-info">
+                                <h3 data-i18n="menu.meals.avocado.name">توست الأفوكادو</h3>
+                                <p class="description" data-i18n="menu.meals.avocado.desc">أفوكادو مهروس طازج على خبز الساوردو مع طماطم كرزية وخضرة دقيقة.</p>
+                                <span class="price" data-i18n="menu.meals.avocado.price">700 دج</span>
+                            </div>
+                        </div>
+
+                        <div class="menu-item">
+                            <div class="menu-item-image">
+                                <img src="img/breakfast-sandwich.jpg" alt="ساندويتش الفطور">
+                            </div>
+                            <div class="menu-item-info">
+                                <h3 data-i18n="menu.meals.breakfast.name">ساندويتش الفطور</h3>
+                                <p class="description" data-i18n="menu.meals.breakfast.desc">بيض بلدي وجبن شيدر وبيكون على خبز بريوش محمّص.</p>
+                                <span class="price" data-i18n="menu.meals.breakfast.price">600 دج</span>
+                            </div>
+                        </div>
+
+                        <div class="menu-item">
+                            <div class="menu-item-badge" data-i18n="menu.badge.vegan">نباتي</div>
+                            <div class="menu-item-image">
+                                <img src="img/quinoa-bowl.jpg" alt="وعاء الكينوا">
+                            </div>
+                            <div class="menu-item-info">
+                                <h3 data-i18n="menu.meals.quinoa.name">وعاء الكينوا</h3>
+                                <p class="description" data-i18n="menu.meals.quinoa.desc">كينوا غني بالبروتين مع خضار مشوية وأفوكادو وصلصة طحينية.</p>
+                                <span class="price" data-i18n="menu.meals.quinoa.price">800 دج</span>
+                            </div>
+                        </div>
+
+                        <div class="menu-item">
+                            <div class="menu-item-image">
+                                <img src="img/chicken-panini.jpg" alt="بانيني الدجاج">
+                            </div>
+                            <div class="menu-item-info">
+                                <h3 data-i18n="menu.meals.panini.name">بانيني الدجاج</h3>
+                                <p class="description" data-i18n="menu.meals.panini.desc">دجاج مشوي مع بيستو وموزاريلا على خبز تشاباتا.</p>
+                                <span class="price" data-i18n="menu.meals.panini.price">850 دج</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 data-i18n="footer.brand">كاريبوري</h3>
+                    <p data-i18n="footer.tagline">حيث كل رشفة تحكي قصة</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Opening Hours</h3>
+                    <p>Monday - Friday: 7am - 8pm</p>
+                    <p>Saturday: 8am - 9pm</p>
+                    <p>Sunday: 8am - 6pm</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 data-i18n="menu.contact.title">اتصل بنا</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Coffee Street, Brewville</p>
+                    <p><i class="fas fa-phone"></i> (555) 123-4567</p>
+                    <p><i class="fas fa-envelope"></i> info@coffeehaven.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-i18n="footer.copy">© 2025 كاريبوري. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

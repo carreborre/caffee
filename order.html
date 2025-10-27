@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اطلب الآن - كاريبوري</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="icon" type="image/svg+xml" href="assets/espresso.svg">
+    <link rel="manifest" href="manifest.json">
+    <meta name="description" content="كاريبوري — قهوة فاخرة ومخبوزات طازجة وأجواء دافئة.">
+    <meta property="og:title" content="اطلب الآن - كاريبوري">
+    <meta property="og:description" content="قهوة فاخرة ومخبوزات طازجة وأجواء دافئة في قلب الجزائر.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="/img/espresso-menu.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <style>
+        .order-form {
+            max-width: 600px;
+            margin: 40px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        .form-group {
+            margin-bottom: 20px;
+        }
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #333;
+        }
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #eee;
+            border-radius: 8px;
+            font-size: 16px;
+            transition: border-color 0.3s;
+        }
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--accent-color);
+        }
+        .order-summary {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+        .submit-btn {
+            width: 100%;
+            background: var(--accent-color);
+            color: white;
+            padding: 15px;
+            border: none;
+            border-radius: 8px;
+            font-size: 18px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        .submit-btn:hover {
+            background-color: #ff8c00;
+        }
+        .quick-order {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+        .quick-item {
+            background: white;
+            border: 2px solid #eee;
+            border-radius: 10px;
+            padding: 15px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s;
+            position: relative;
+        }
+        .quick-item:hover {
+            border-color: var(--accent-color);
+            background: #fffaf1;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+        }
+        .quick-item.selected {
+            border-color: var(--accent-color);
+            background: #fff5e6;
+            box-shadow: 0 8px 18px rgba(255,140,0,0.25);
+        }
+        .quick-item.selected::after {
+            content: '✓';
+            position: absolute;
+            top: 8px;
+            left: 8px;
+            width: 22px;
+            height: 22px;
+            line-height: 22px;
+            text-align: center;
+            font-size: 14px;
+            color: #fff;
+            background: var(--accent-color);
+            border-radius: 50%;
+        }
+        .quick-item img {
+            width: 60px;
+            height: 60px;
+            object-fit: cover;
+            border-radius: 50%;
+            margin-bottom: 10px;
+        }
+        /* Fix oversized logo in navbar */
+        /* Using global navbar styles from styles.css */
+    </style>
+</head>
+<body>
+    <!-- Navigation (consistent across site) -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <a href="index.html">
+                    <i class="fas fa-mug-hot"></i>
+                    <span data-i18n="brand.name">كاريبوري</span>
+                </a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" data-i18n="nav.home">الرئيسية</a></li>
+                <li><a href="menu.html" data-i18n="nav.menu">القائمة</a></li>
+                <li><a href="order.html" class="active" data-i18n="nav.order">اطلب الآن</a></li>
+                <li><a href="hours.html" data-i18n="nav.hours">ساعات العمل</a></li>
+                <li><a href="contact.html" data-i18n="nav.contact">اتصل بنا</a></li>
+            </ul>
+            <div class="lang-switcher">
+                <button class="lang-btn" id="lang-ar">🇩🇿 العربية</button>
+            </div>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="order-form">
+            <h1 style="text-align: center; margin-bottom: 30px;">اطلب طعامك المفضل</h1>
+            
+            <!-- Quick Order Section -->
+            <h3>الأكثر طلباً</h3>
+            <div class="quick-order">
+                <div class="quick-item" data-item="espresso" data-price="200">
+                    <img src="img/espresso-menu.jpg" alt="إسبريسو">
+                    <h4>إسبريسو</h4>
+                    <p>200 دج</p>
+                </div>
+                <div class="quick-item" data-item="croissant" data-price="150">
+                    <img src="img/croissant.jpg" alt="كرواسون">
+                    <h4>كرواسون</h4>
+                    <p>150 دج</p>
+                </div>
+                <div class="quick-item" data-item="cappuccino" data-price="250">
+                    <img src="img/cappuccino.jpg" alt="كابوتشينو">
+                    <h4>كابوتشينو</h4>
+                    <p>250 دج</p>
+                </div>
+                <div class="quick-item" data-item="avocado-toast" data-price="350">
+                    <img src="img/avocado-toast.jpg" alt="توست الأفوكادو">
+                    <h4>توست الأفوكادو</h4>
+                    <p>350 دج</p>
+                </div>
+            </div>
+
+            <form id="orderForm">
+                <!-- Customer Info -->
+                <div class="form-group">
+                    <label for="name">الاسم الكامل *</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">رقم الهاتف *</label>
+                    <input type="tel" id="phone" name="phone" required placeholder="0664029193">
+                </div>
+
+                <!-- Order Details -->
+                <div class="form-group">
+                    <label for="items">طلبك (اختر من الأعلى أو اكتب هنا)</label>
+                    <textarea id="items" name="items" rows="3" placeholder="مثال: إسبريسو × 2، كرواسون × 1"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="pickup-time">وقت الاستلام</label>
+                    <select id="pickup-time" name="pickup-time">
+                        <option value="asap">في أقرب وقت (15-20 دقيقة)</option>
+                        <option value="30min">خلال 30 دقيقة</option>
+                        <option value="1hour">خلال ساعة</option>
+                        <option value="custom">وقت محدد</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="notes">ملاحظات إضافية</label>
+                    <textarea id="notes" name="notes" rows="2" placeholder="أي طلبات خاصة أو تعديلات"></textarea>
+                </div>
+
+                <!-- Order Summary -->
+                <div class="order-summary">
+                    <h4>ملخص الطلب</h4>
+                    <div id="order-items">لم تختر أي عنصر بعد</div>
+                    <div style="border-top: 1px solid #ddd; margin-top: 10px; padding-top: 10px;">
+                        <strong>المجموع: <span id="total-price">0</span> دج</strong>
+                    </div>
+                </div>
+
+                <button type="submit" class="submit-btn">
+                    <i class="fab fa-whatsapp"></i> إرسال الطلب عبر واتساب
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        let selectedItems = [];
+        let totalPrice = 0;
+
+        // Quick order selection
+        document.querySelectorAll('.quick-item').forEach(item => {
+            item.addEventListener('click', function() {
+                const itemName = this.dataset.item;
+                const itemPrice = parseInt(this.dataset.price);
+                const itemTitle = this.querySelector('h4').textContent;
+                
+                this.classList.toggle('selected');
+                
+                if (this.classList.contains('selected')) {
+                    selectedItems.push({name: itemTitle, price: itemPrice});
+                } else {
+                    selectedItems = selectedItems.filter(i => i.name !== itemTitle);
+                }
+                
+                updateOrderSummary();
+            });
+        });
+
+        function updateOrderSummary() {
+            const orderItemsDiv = document.getElementById('order-items');
+            const totalPriceSpan = document.getElementById('total-price');
+            const itemsTextarea = document.getElementById('items');
+            
+            if (selectedItems.length === 0) {
+                orderItemsDiv.innerHTML = 'لم تختر أي عنصر بعد';
+                totalPrice = 0;
+            } else {
+                orderItemsDiv.innerHTML = selectedItems.map(item => 
+                    `${item.name} - ${item.price} دج`
+                ).join('<br>');
+                totalPrice = selectedItems.reduce((sum, item) => sum + item.price, 0);
+                
+                // Update textarea
+                itemsTextarea.value = selectedItems.map(item => item.name).join('، ');
+            }
+            
+            totalPriceSpan.textContent = totalPrice;
+        }
+
+        // Form submission
+        document.getElementById('orderForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('name').value;
+            const phone = document.getElementById('phone').value;
+            const items = document.getElementById('items').value;
+            const pickupTime = document.getElementById('pickup-time').value;
+            const notes = document.getElementById('notes').value;
+            
+            if (!name || !phone) {
+                alert('يرجى ملء الاسم ورقم الهاتف');
+                return;
+            }
+            
+            let message = `مرحباً، أريد طلب من كاريبوري:\n\n`;
+            message += `الاسم: ${name}\n`;
+            message += `الهاتف: ${phone}\n\n`;
+            message += `الطلب:\n${items}\n\n`;
+            message += `وقت الاستلام: ${getPickupTimeText(pickupTime)}\n`;
+            if (notes) message += `ملاحظات: ${notes}\n`;
+            message += `\nالمجموع: ${totalPrice} دج`;
+            
+            const whatsappUrl = `https://wa.me/213664029193?text=${encodeURIComponent(message)}`;
+            window.open(whatsappUrl, '_blank');
+        });
+
+        function getPickupTimeText(value) {
+            const options = {
+                'asap': 'في أقرب وقت (15-20 دقيقة)',
+                '30min': 'خلال 30 دقيقة',
+                '1hour': 'خلال ساعة',
+                'custom': 'وقت محدد'
+            };
+            return options[value] || value;
+        }
+    </script>
+</body>
+</html>

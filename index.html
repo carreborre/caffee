@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>كاريبوري - تجربة قهوة مميزة</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="icon" type="image/svg+xml" href="assets/espresso.svg">
+    <link rel="manifest" href="manifest.json">
+    <meta name="description" content="كاريبوري — قهوة فاخرة ومخبوزات طازجة وأجواء دافئة.">
+    <meta property="og:title" content="كاريبوري - تجربة قهوة مميزة">
+    <meta property="og:description" content="قهوة فاخرة ومخبوزات طازجة وأجواء دافئة في قلب الجزائر.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="/img/espresso-menu.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <a href="index.html">
+                    <i class="fas fa-mug-hot"></i>
+                    <span data-i18n="brand.name">كاريبوري</span>
+                </a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active" data-i18n="nav.home">الرئيسية</a></li>
+                <li><a href="menu.html" data-i18n="nav.menu">القائمة</a></li>
+                <li><a href="order.html" data-i18n="nav.order">اطلب الآن</a></li>
+                <li><a href="hours.html" data-i18n="nav.hours">ساعات العمل</a></li>
+                <li><a href="contact.html" data-i18n="nav.contact">اتصل بنا</a></li>
+            </ul>
+            <div class="lang-switcher">
+                <button class="lang-btn" id="lang-ar">🇩🇿 العربية</button>
+            </div>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Special Offer Banner -->
+    <div class="special-banner">
+        <div class="container">
+            <span class="special-text">🔥 عرض اليوم: قهوة + كرواسون بـ 450 دج فقط!</span>
+            <a href="https://wa.me/213664029193?text=أريد%20عرض%20اليوم%20-%20قهوة%20وكرواسون" class="special-btn">اطلب الآن</a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1 class="hero-title" data-i18n="index.hero_title">اختبر قهوة فاخرة</h1>
+            <p data-i18n="index.hero_subtitle">قهوة حرفية، مخبوزات طازجة، وأجواء دافئة</p>
+            <div class="hero-actions">
+                <a href="menu.html" class="btn" data-i18n="index.hero_cta">استكشف قائمتنا</a>
+                <a href="https://wa.me/213664029193?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%84%D8%A8%D8%A7%D9%8B%20%D9%85%D9%86%20%D9%83%D8%A7%D8%B1%D9%8A%D8%A8%D9%88%D8%B1%D9%8A" class="btn btn-secondary">اطلب عبر واتساب</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Welcome Section -->
+    <section class="welcome-section">
+        <div class="container">
+            <h2 class="section-title" data-i18n="index.welcome_title">مرحبًا بكم في كاريبوري</h2>
+            <div class="welcome-content welcome-text">
+                <p data-i18n="index.welcome_p1">في كاريبوري نمزج أجود حبوب القهوة مع طرق تحضير حرفية وأطباق شهية لنمنحكم تجربة دافئة للجميع.</p>
+                <p data-i18n="index.welcome_p2">سواء كنت تبحث عن إسبريسو صباحي، أو تستمتع بكرواسون ساخن، أو ترغب في وجبة مشبعة، فأنت في المكان المناسب.</p>
+                <a href="menu.html" class="btn" data-i18n="index.welcome_cta">تصفح القائمة</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Items -->
+    <section class="featured-section">
+        <div class="container">
+            <h2 class="section-title" data-i18n="featured.title">الأطباق المميزة</h2>
+            <div class="featured-items">
+                <div class="featured-item" style="--item-index: 0;">
+                    <div class="menu-item-badge" data-i18n="featured.badge.popular">الأكثر طلبًا</div>
+                    <div class="featured-img">
+                        <img src="assets/espresso.svg" alt="إسبريسو">
+                    </div>
+                    <div class="featured-info">
+                        <h3 data-i18n="featured.espresso.name">إسبريسو</h3>
+                        <p data-i18n="featured.espresso.desc">جرعة مركزة من القهوة بطبقة كريما رائعة.</p>
+                        <div class="price" data-i18n="featured.espresso.price">200 دج</div>
+                    </div>
+                </div>
+                <div class="featured-item" style="--item-index: 1;">
+                    <div class="menu-item-badge" data-i18n="featured.badge.chefs">اختيار الشيف</div>
+                    <div class="featured-img">
+                        <img src="assets/avocado-toast.svg" alt="توست الأفوكادو">
+                    </div>
+                    <div class="featured-info">
+                        <h3 data-i18n="featured.avocado.name">توست الأفوكادو</h3>
+                        <p data-i18n="featured.avocado.desc">أفوكادو مهروس طازج على خبز الساوردو مع طماطم كرزية وخضرة دقيقة.</p>
+                        <div class="price" data-i18n="featured.avocado.price">700 دج</div>
+                    </div>
+                </div>
+                <div class="featured-item" style="--item-index: 2;">
+                    <div class="menu-item-badge" data-i18n="featured.badge.new">جديد</div>
+                    <div class="featured-img">
+                        <img src="assets/cheesecake.svg" alt="تشيز كيك">
+                    </div>
+                    <div class="featured-info">
+                        <h3 data-i18n="featured.cheesecake.name">تشيز كيك</h3>
+                        <p data-i18n="featured.cheesecake.desc">تشيز كيك نيويوركي كريمي مع صلصة التوت.</p>
+                        <div class="price" data-i18n="featured.cheesecake.price">900 دج</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Us -->
+    <section class="why-us">
+        <div class="container">
+            <h2 class="section-title">لماذا كاريبوري؟</h2>
+            <div class="why-grid">
+                <div class="why-card">
+                    <i class="fas fa-seedling"></i>
+                    <h3>حبوب مختارة</h3>
+                    <p>نختار أجود الحبوب ونحمصها بعناية لضمان أفضل نكهة.</p>
+                </div>
+                <div class="why-card">
+                    <i class="fas fa-bread-slice"></i>
+                    <h3>مخبوزات طازجة</h3>
+                    <p>نخبز يوميًا لضمان طراوة ونكهة لا تُقاوم.</p>
+                </div>
+                <div class="why-card">
+                    <i class="fas fa-heart"></i>
+                    <h3>أجواء دافئة</h3>
+                    <p>مكان مريح يليق بلحظاتك مع العائلة والأصدقاء.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">آراء الزبائن</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial">
+                    <p>“أفضل قهوة تذوّقتها! والكرواسون يذوب في الفم.”</p>
+                    <span>— سلمى</span>
+                </div>
+                <div class="testimonial">
+                    <p>“مكان رائع للاسترخاء والعمل. طاقم ودود وقهوة ممتازة.”</p>
+                    <span>— أمين</span>
+                </div>
+                <div class="testimonial">
+                    <p>“أفوجاتو أسطوري! مزيج مثالي بين القهوة والآيس كريم.”</p>
+                    <span>— نور الدين</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="gallery">
+        <div class="container">
+            <h2 class="section-title">لقطات من أجوائنا</h2>
+            <div class="gallery-grid">
+                <img src="img/espresso-menu.jpg" alt="إسبريسو" loading="lazy">
+                <img src="img/croissant.jpg" alt="كرواسون" loading="lazy">
+                <img src="img/affogato.jpg" alt="أفوجاتو" loading="lazy">
+                <img src="img/avocado-toast.jpg" alt="توست الأفوكادو" loading="lazy">
+                <img src="img/frappuccino.jpg" alt="فرابوتشينو" loading="lazy">
+                <img src="img/tiramisu.jpg" alt="تيراميسو" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 data-i18n="footer.brand">كاريبوري</h3>
+                    <p data-i18n="footer.tagline">نقدّم قهوة فاخرة وأطعمة شهية في أجواء دافئة منذ 2010.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3 data-i18n="footer.hours_title">ساعات العمل</h3>
+                    <p data-i18n="footer.hours_week">الإثنين - الجمعة: 07:00 صباحًا - 08:00 مساءً</p>
+                    <p data-i18n="footer.hours_sat">السبت: 08:00 صباحًا - 09:00 مساءً</p>
+                    <p data-i18n="footer.hours_sun">الأحد: 08:00 صباحًا - 06:00 مساءً</p>
+                </div>
+                <div class="footer-section">
+                    <h3 data-i18n="footer.contact_title">تواصل معنا</h3>
+                    <p data-i18n="footer.address"><i class="fas fa-map-marker-alt"></i> بني مسوس، الجزائر العاصمة، الجزائر</p>
+                    <p data-i18n="footer.phone"><i class="fas fa-phone"></i> +213 541 23 45 67</p>
+                    <p data-i18n="footer.email"><i class="fas fa-envelope"></i> info@carreborre.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-i18n="footer.copy">© 2025 كاريبوري. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+   
+</body>
+</html>

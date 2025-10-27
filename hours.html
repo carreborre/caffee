@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>كاريبوري - ساعات العمل</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="icon" type="image/svg+xml" href="assets/espresso.svg">
+    <link rel="manifest" href="manifest.json">
+    <meta name="description" content="كاريبوري — قهوة فاخرة ومخبوزات طازجة وأجواء دافئة.">
+    <meta property="og:title" content="كاريبوري - ساعات العمل">
+    <meta property="og:description" content="قهوة فاخرة ومخبوزات طازجة وأجواء دافئة في قلب الجزائر.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="/img/espresso-menu.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <a href="index.html">
+                    <i class="fas fa-mug-hot"></i>
+                    <span data-i18n="brand.name">كاريبوري</span>
+                </a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" data-i18n="nav.home">الرئيسية</a></li>
+                <li><a href="menu.html" data-i18n="nav.menu">القائمة</a></li>
+                <li><a href="order.html" data-i18n="nav.order">اطلب الآن</a></li>
+                <li><a href="hours.html" class="active" data-i18n="nav.hours">ساعات العمل</a></li>
+                <li><a href="contact.html" data-i18n="nav.contact">اتصل بنا</a></li>
+            </ul>
+            <div class="lang-switcher">
+                <button class="lang-btn" id="lang-ar">🇩🇿 العربية</button>
+            </div>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+    <!-- Special Offer Banner (same as home) -->
+    <div class="special-banner">
+        <div class="container">
+            <span class="special-text">🔥 عرض اليوم: قهوة + كرواسون بـ 450 دج فقط!</span>
+            <a href="https://wa.me/213664029193?text=أريد%20عرض%20اليوم%20-%20قهوة%20وكرواسون" class="special-btn">اطلب الآن</a>
+        </div>
+    </div>
+
+    <header class="page-header">
+        <div class="container">
+            <h1 data-i18n="hours.header.title">ساعات العمل</h1>
+            <p data-i18n="hours.header.subtitle">نحن هنا لخدمتكم</p>
+        </div>
+    </header>
+
+    <main>
+        <section class="hours-section">
+            <div class="container">
+                <div class="hours-content">
+                    <div class="hours-card">
+                        <div class="hours-header">
+                            <i class="fas fa-clock"></i>
+                            
+                            <h2 data-i18n="hours.header.title">ساعات العمل</h2>
+                        </div>
+                        <table class="schedule-table">
+                            <thead>
+                                <tr>
+                                     <th data-i18n="hours.table.day">اليوم</th>
+                                     <th data-i18n="hours.table.hours">ساعات العمل</th>
+                                 </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                     <td class="day-highlight" data-i18n="hours.mon">الإثنين</td>
+                                     <td class="time-highlight" data-i18n="hours.mon.time">07:00 صباحًا - 08:00 مساءً</td>
+                                 </tr>
+                                <tr>
+                                     <td class="day-highlight" data-i18n="hours.tue">الثلاثاء</td>
+                                     <td class="time-highlight" data-i18n="hours.tue.time">07:00 صباحًا - 08:00 مساءً</td>
+                                 </tr>
+                                <tr>
+                                     <td class="day-highlight" data-i18n="hours.wed">الأربعاء</td>
+                                     <td class="time-highlight" data-i18n="hours.wed.time">07:00 صباحًا - 08:00 مساءً</td>
+                                 </tr>
+                                <tr>
+                                     <td class="day-highlight" data-i18n="hours.thu">الخميس</td>
+                                     <td class="time-highlight" data-i18n="hours.thu.time">07:00 صباحًا - 08:00 مساءً</td>
+                                 </tr>
+                                <tr>
+                                     <td class="day-highlight" data-i18n="hours.fri">الجمعة</td>
+                                     <td class="time-highlight" data-i18n="hours.fri.time">07:00 صباحًا - 08:00 مساءً</td>
+                                 </tr>
+                                <tr>
+                                     <td class="day-highlight" data-i18n="hours.sat">السبت</td>
+                                     <td class="time-highlight" data-i18n="hours.sat.time">08:00 صباحًا - 09:00 مساءً</td>
+                                 </tr>
+                                <tr>
+                                     <td class="day-highlight" data-i18n="hours.sun">الأحد</td>
+                                     <td class="time-highlight" data-i18n="hours.sun.time">08:00 صباحًا - 06:00 مساءً</td>
+                                 </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    
+                    <div class="special-hours">
+                        <h3 data-i18n="hours.holiday.title">ساعات العطل</h3>
+                        <p data-i18n="hours.holiday.text">قد تتغير ساعات العمل خلال العطل. راجع حساباتنا على الشبكات الاجتماعية للتحديثات.</p>
+                         
+                         <div class="holiday-note">
+                             <i class="fas fa-exclamation-circle"></i>
+                            <p data-i18n="hours.holiday.note">نغلق يوم عيد الميلاد ويوم رأس السنة.</p>
+                         </div>
+                    </div>
+                </div>
+                
+                <div class="visit-info">
+                    <div class="info-card">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h3 data-i18n="hours.visit.location.title">الموقع</h3>
+                        <p data-i18n="hours.visit.location.text">123 شارع القهوة<br>بريوفيل، كاليفورنيا 90210</p>
+                    </div>
+                    
+                    <div class="info-card">
+                        <i class="fas fa-parking"></i>
+                        <h3 data-i18n="hours.visit.parking.title">موقف السيارات</h3>
+                        <p data-i18n="hours.visit.parking.text">موقف مجاني خلف المبنى</p>
+                    </div>
+                    
+                    <div class="info-card">
+                        <i class="fas fa-wifi"></i>
+                        <h3 data-i18n="hours.visit.amenities.title">المزايا</h3>
+                        <p data-i18n="hours.visit.amenities.text">واي فاي مجاني، منافذ كهرباء، جلسات خارجية</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 data-i18n="footer.brand">كاريبوري</h3>
+                    <p data-i18n="footer.tagline">نقدّم قهوة فاخرة وأطعمة شهية في أجواء دافئة منذ 2010.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 data-i18n="footer.hours_title">ساعات العمل</h3>
+                    <p data-i18n="footer.hours_week">الإثنين - الجمعة: 07:00 صباحًا - 08:00 مساءً</p>
+                    <p data-i18n="footer.hours_sat">السبت: 08:00 صباحًا - 09:00 مساءً</p>
+                    <p data-i18n="footer.hours_sun">الأحد: 08:00 صباحًا - 06:00 مساءً</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 data-i18n="footer.contact_title">تواصل معنا</h3>
+                    <p data-i18n="footer.address"><i class="fas fa-map-marker-alt"></i> بني مسوس، الجزائر العاصمة، الجزائر</p>
+                    <p data-i18n="footer.phone"><i class="fas fa-phone"></i> +213 541 23 45 67</p>
+                    <p data-i18n="footer.email"><i class="fas fa-envelope"></i> info@carreborre.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-i18n="footer.copy">© 2025 كاريبوري. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

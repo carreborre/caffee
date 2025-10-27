@@ -1,0 +1,17 @@
+{
+  "name": "كاريبوري - مقهى ومخبوزات",
+  "short_name": "كاريبوري",
+  "start_url": "/index.html",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ff9900",
+  "icons": [
+    {
+      "src": "assets/espresso.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
